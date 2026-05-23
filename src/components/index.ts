@@ -1,0 +1,12 @@
+export { ActivityBar } from './ActivityBar';
+export { Sidebar } from './Sidebar';
+export { ExplorerPanel } from './ExplorerPanel';
+export { GitPanel } from './GitPanel';
+export { SearchPanel } from './SearchPanel';
+export { Editor } from './Editor';
+export { WelcomePanel } from './WelcomePanel';
+export { Terminal } from './Terminal';
+export { StatusBar } from './StatusBar';
+export { DiffView } from './DiffView';
+export { ThreeWayMerge } from './ThreeWayMerge';
+export { FileHistory } from './FileHistory';
